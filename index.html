@@ -18,13 +18,7 @@
 <script src="js/videos.js"></script>
 <script src="js/app.js"></script>
 <script>
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-link.addEventListener('click', e => {
-e.preventDefault();
-const id = link.getAttribute('href').slice(1);
-const section = id && document.getElementById(id);
-if (section) section.scrollIntoView({ behavior: 'smooth' });
-else window.scrollTo({ top: 0, behavior: 'smooth' });
-});
+window.addEventListener('hashchange', () => {
+  history.replaceState(null, '', location.pathname + location.search);
 });
 </script></body></html>
