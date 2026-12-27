@@ -32,7 +32,7 @@ nav a{color:var(--fg);text-decoration:none;border-bottom:2px solid transparent;t
 nav a:hover,nav a[aria-current]{color:var(--ac);border-color:var(--ac)}
 .b{border-radius:6px;background:var(--ac);color:#fff;transition:transform .3s}
 .b:hover{transform:translateY(-3px)}
-.hero{background:linear-gradient(120deg,#fff 30%,#fde3e8)}
+.hero{background:linear-gradient(120deg,#fff 30%,#f7ecd6)}
 .hero>div{animation:up .9s both}.hero>.ph{animation:up .9s .25s both,float 5s 1.2s ease-in-out infinite}
 .st,.gal img{animation:up .8s .4s both}.gal img{transition:transform .4s}.gal img:hover{transform:scale(1.04)}
 @keyframes up{from{opacity:0;transform:translateY(30px)}}
