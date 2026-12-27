@@ -6,11 +6,14 @@ const missing=window.videoFiles?'Can’t play this video':'Coming soon';
 
 nav.innerHTML='<a href="#home">Home</a>'+Object.entries(sections).map(([k,v])=>'<a href="#'+k+'">'+v[0]+'</a>').join('');
 
+let current=location.hash.slice(1); // so old #makeup links still open
+
 function show(){
-  const key=location.hash.slice(1),c=sections[key],items=c&&withFolderVideos(key,c[1]);
+  const key=current,c=sections[key],items=c&&withFolderVideos(key,c[1]);
   home.hidden=!!c;
-  nav.querySelectorAll('a').forEach(a=>a.toggleAttribute('aria-current',a.hash===(c?location.hash:'#home')));
+  nav.querySelectorAll('a').forEach(a=>a.toggleAttribute('aria-current',a.hash===(c?'#'+key:'#home')));
   box.innerHTML=c?'<h2>'+c[0]+'</h2><div class="g '+gridType(items)+'">'+items.map(tile).join('')+'</div>':'';
+  if(location.hash)history.replaceState(null,'',location.pathname+location.search);
   scrollTo(0,0);
 }
 
@@ -98,4 +101,12 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&header.classList.contains('open')){setMenu(false);menu.focus()}
 });
 
-addEventListener('hashchange',show);show();
+// Open categories without putting #name in the address
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(!a)return;
+  e.preventDefault();
+  current=a.getAttribute('href').slice(1);
+  show();
+});
+show();
