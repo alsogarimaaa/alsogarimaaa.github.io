@@ -32,7 +32,7 @@ nav a{color:var(--fg);text-decoration:none;border-bottom:2px solid transparent;t
 nav a:hover,nav a[aria-current]{color:var(--ac);border-color:var(--ac)}
 .b{border-radius:6px;background:var(--ac);color:#fff;transition:transform .3s}
 .b:hover{transform:translateY(-3px)}
-.hero{background:linear-gradient(120deg,#fff 30%,#f7ecd6)}
+.hero{background:linear-gradient(120deg,#fff 30%,#f8e4bd)}
 .hero>div{animation:up .9s both}.hero>.ph{animation:up .9s .25s both,float 5s 1.2s ease-in-out infinite}
 .st,.gal img{animation:up .8s .4s both}.gal img{transition:transform .4s}.gal img:hover{transform:scale(1.04)}
 @keyframes up{from{opacity:0;transform:translateY(30px)}}
@@ -40,7 +40,7 @@ nav a:hover,nav a[aria-current]{color:var(--ac);border-color:var(--ac)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 :root,:root[data-theme="dark"],:root:not([data-theme="light"]){--bg:#fffdfc;--fg:#3b2810;--ac:#94600f}
 header{box-shadow:0 2px 14px #94600f22}
-.hero{background:linear-gradient(120deg,#fff 30%,#f7ecd6)}
+.hero{background:linear-gradient(120deg,#fff 30%,#f8e4bd)}
 .em{position:relative;margin:34px 6px}
 .em i{position:absolute;left:50%;top:50%;font-style:normal;font-size:1.4rem;opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.2);transition:transform .5s cubic-bezier(.3,1.6,.5,1),opacity .3s}
 .em:is(:hover,:focus,:active) i{opacity:1}
