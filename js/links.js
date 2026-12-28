@@ -1,7 +1,7 @@
 // Photos: order here = order on the page. Add #wide for landscape or square photos (two columns wide).
 //
 // Videos: put any .mp4 in the page's folder and deploy. It shows up on that page, whatever its name:
-//   videos/western  videos/traditional  videos/ugc  videos/travel  videos/acting  videos/makeup
+//   videos/western  videos/traditional  videos/ugc  videos/promo  videos/travel  videos/acting  videos/makeup
 // The "videos/..." lines below are optional: they only decide where among the photos a video goes.
 // A file with that name takes that spot, and other videos fill the free spots in order.
 // The Instagram reel meant for each spot is noted next to it. Spots with no video are hidden.
@@ -75,7 +75,7 @@ const sections={
   ]
  ],
  "ugc": [
-  "Clothing Brands UGC & Ads",
+  "Clothing Brands UGC",
   [
    "videos/ugc/1.mp4", // https://www.instagram.com/reel/DYL53yJhgrU/
    "videos/ugc/2.mp4", // https://www.instagram.com/reel/DYP0IaEB2cZ/
@@ -84,6 +84,12 @@ const sections={
    "videos/ugc/5.mp4", // https://www.instagram.com/reel/DZM4ymqpDgj/
    "videos/ugc/6.mp4", // https://www.instagram.com/reel/DZPpz92TH6-/
    "videos/ugc/7.mp4" // https://www.instagram.com/reel/Db8L-_3RgzH/
+  ]
+ ],
+ "promo": [
+  "Advertisements",
+  [
+   ""
   ]
  ],
  "travel": [
