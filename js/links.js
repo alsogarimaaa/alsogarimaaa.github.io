@@ -86,7 +86,7 @@ const sections={
    "videos/ugc/7.mp4" // https://www.instagram.com/reel/Db8L-_3RgzH/
   ]
  ],
- "promo": [
+ "Promo": [
   "Advertisements",
   [
    ""
