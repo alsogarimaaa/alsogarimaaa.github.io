@@ -81,7 +81,14 @@ onMedia('pause',(card,v,btn)=>{
   btn.setAttribute('aria-label',card.classList.contains('missing')?missing:'Play video');
 });
 onMedia('ended',(card,v)=>{v.currentTime=0});
-onMedia('loadedmetadata',card=>card.classList.remove('missing'));
+// Square and landscape videos keep their own shape instead of being cropped to 9:16.
+onMedia('loadedmetadata',(card,v)=>{
+  card.classList.remove('missing');
+  if(v.videoWidth>=v.videoHeight){
+    card.style.aspectRatio=v.videoWidth+'/'+v.videoHeight;
+    card.style.alignSelf='start';
+  }
+});
 onMedia('error',(card,v,btn)=>{
   v.pause();
   card.classList.remove('loading','playing');
