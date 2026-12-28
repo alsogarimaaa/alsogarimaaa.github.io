@@ -65,13 +65,7 @@ const sections={
    "img/traditional/26.jpg",
    "img/traditional/27.jpg",
    "img/traditional/28.jpg",
-   "img/traditional/29.jpg",
-   "img/traditional/30.jpg",
-   "img/traditional/31.jpg",
-   "img/traditional/32.jpg",
-   "img/traditional/33.jpg",
-   "img/traditional/34.jpg",
-   "img/traditional/35.jpg"
+   "img/traditional/29.jpg"
   ]
  ],
  "ugc": [
@@ -110,7 +104,13 @@ const sections={
   "Makeup Shoots",
   [
    "videos/makeup/1.mp4", // https://www.instagram.com/reel/Dc0JRB6sM3K/
-   "videos/makeup/2.mp4" // https://www.instagram.com/reel/DdTE463TrMx/
+   "videos/makeup/2.mp4",
+   "img/traditional/30.jpg",
+   "img/traditional/31.jpg",
+   "img/traditional/32.jpg",
+   "img/traditional/33.jpg",
+   "img/traditional/34.jpg",
+   "img/traditional/35.jpg"
   ]
  ]
 };
